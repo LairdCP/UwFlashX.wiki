@@ -1,0 +1,1 @@
+There is a UwTerminalX/UwFlashX mailing list which can be viewed on https://groups.io/g/UwTerminalX which also contains information on how to subscript to the mailing list and has an archive of all posted discussions.
