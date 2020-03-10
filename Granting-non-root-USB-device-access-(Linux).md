@@ -1,0 +1,1 @@
+Please see the page on [UwTerminalX wiki site](https://github.com/LairdCP/UwTerminalX/wiki/Granting-non-root-USB-device-access-\(Linux\)) for details
