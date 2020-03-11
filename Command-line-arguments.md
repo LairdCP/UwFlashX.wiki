@@ -68,6 +68,14 @@ Please also note that information about these command line parameters can be fou
 
     [Verify written data :: 0=No, 1=Yes]
 
+### UARTBREAK=n
+
+    [Send UART BREAK prior to upgrade :: 0=No, 1=Yes]
+
+### DTS=n
+
+    [DTS line status during UART BREAK :: 0=Deasserted, 1=Asserted]
+
 ### DISABLEENHANCED
 
     Disables the enhanced bootloader functionality and instead forces legacy mode.
