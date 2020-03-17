@@ -23,7 +23,7 @@ Once configured, UwFlashX should look similar to:
 
 If you are using a Laird Connectivity BL654-based USB dongle (451-00003) then configure the BL654 specific options by:
 
-* Changing bootloader entrance method to 'FTDI reset & AT+FUP command (BL654 USB)'
+* Changing bootloader entrance method to 'FTDI reset & AT+FUP command (BL654 USB)' - note that you will be unable to use this option on a mac and will have to set this to 'AT+FUP command (smartBASIC)', if there is an autorun application on the module which closes the UART, you will be unable to upgrade the module from a mac and will have to use Windows/Linux.
 * Setting the application baud to 115200
 * Setting the bootloader baud to 115200
 * Ensuring the 'Send UART BREAK prior to upgrade' checkbox is unticked
